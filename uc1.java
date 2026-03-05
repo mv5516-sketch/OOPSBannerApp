@@ -1,5 +1,5 @@
 public class uc1 {
     public static void main(String[] args) {
-         System.out.println("00PS");
-}
+        System.out.println("00PS");
+    }
 }
