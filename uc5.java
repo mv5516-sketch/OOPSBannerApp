@@ -1,0 +1,20 @@
+package OOPSBannerApp;
+
+public class uc5 { 
+       public static void main(String[] arg){
+		    String[] lines={
+				String.join(" ", "   ***   ", "   ***   ", "******   ", "  *****  "),
+				String.join(" ", " **   ** ", " **   ** ", "**    ** ", " **   ** "),
+				String.join(" ", "**     **", "**     **", "**     **", "**       "),
+				String.join(" ", "**     **", "**     **", "**    ** ", " **      "),
+				String.join(" ", "**     **", "**     **", "******   ", "  *****  "),
+				String.join(" ", "**     **", "**     **", "**       ", "      ** "),
+				String.join(" ", "**     **", "**     **", "**       ", "       **"),
+				String.join(" ", " **   ** ", " **   ** ", "**       ", " **   ** "),
+				String.join(" ", "   ***   ", "   ***   ", "**       ", "  *****  "),
+			};
+			for (String line : lines){
+				System.out.println(line);
+			}
+       }
+}
